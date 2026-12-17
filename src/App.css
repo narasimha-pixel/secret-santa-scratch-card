@@ -1,0 +1,167 @@
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+}
+
+.page {
+  min-height: 100vh;
+  padding: 35px 16px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  position: relative;
+  overflow: hidden;
+  background: radial-gradient(circle at top, #246b4a, #082e23 75%);
+}
+
+.snow {
+  position: absolute;
+  color: #f9df91;
+  font-size: 48px;
+  opacity: 0.7;
+}
+
+.snow-one {
+  top: 8%;
+  left: 8%;
+}
+
+.snow-two {
+  bottom: 8%;
+  right: 8%;
+}
+
+.card {
+  width: 100%;
+  max-width: 480px;
+  padding: 28px 22px;
+  border: 2px solid #d8b65e;
+  border-radius: 24px;
+  text-align: center;
+  color: #fff7df;
+  background: linear-gradient(145deg, #174a35, #0b3024);
+  box-shadow: 0 20px 60px #0006;
+}
+
+.holly {
+  color: #f9df91;
+  font-size: 28px;
+}
+
+.eyebrow {
+  margin-top: 20px;
+  color: #f9df91;
+  font-size: 11px;
+  letter-spacing: 3px;
+}
+
+h1 {
+  margin: 12px 0;
+  color: #f9df91;
+  font-family: Georgia, serif;
+  font-size: clamp(35px, 9vw, 48px);
+}
+
+.intro {
+  line-height: 1.6;
+  color: #f4e8d0;
+}
+
+.gift-icon {
+  margin: 20px 0;
+  font-size: 34px;
+}
+
+.reveal-box {
+  position: relative;
+  overflow: hidden;
+  padding: 20px 12px;
+  min-height: 230px;
+  border-radius: 16px;
+  color: #78212b;
+  background: #fff3d5;
+}
+
+.reveal-label {
+  font-size: 11px;
+  font-weight: bold;
+  letter-spacing: 2px;
+}
+
+.reveal-box h2 {
+  margin: 18px 0;
+  font-family: Georgia, serif;
+  font-size: 27px;
+}
+
+.hint {
+  font-size: 12px;
+  color: #805c42;
+}
+
+.scratch-canvas {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  touch-action: none;
+  cursor: crosshair;
+}
+
+.details {
+  margin-top: 24px;
+  text-align: left;
+}
+
+.detail-row {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  margin: 12px 0;
+  padding: 14px;
+  border: 1px solid #ffffff26;
+  border-radius: 12px;
+  background: #ffffff0b;
+}
+
+.detail-row > span {
+  font-size: 25px;
+}
+
+.detail-row div {
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+}
+
+.detail-row small {
+  color: #f9df91;
+  font-size: 10px;
+  letter-spacing: 1.5px;
+}
+
+.detail-row strong {
+  font-size: 15px;
+}
+
+.footer {
+  margin: 25px 0 0;
+  color: #f9df91;
+  font-family: Georgia, serif;
+  font-style: italic;
+}
+
+@media (max-width: 400px) {
+  .card {
+    padding: 22px 15px;
+  }
+
+  .detail-row strong {
+    font-size: 14px;
+  }
+}
