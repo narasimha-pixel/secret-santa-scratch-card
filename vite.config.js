@@ -1,7 +1,9 @@
-import react from '@vitejs/plugin-react'
-import { defineConfig } from 'vite'
 
-// https://vite.dev/config/
+import { defineConfig } from 'vite'
+import react from '@vitejs/plugin-react'
+import { oxlint } from 'vite-plugin-oxlint'
+
 export default defineConfig({
-  plugins: [react()],
+  plugins: [react(), oxlint()],
+  base: '/secret-santa-scratch-card/',
 })
